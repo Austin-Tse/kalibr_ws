@@ -4,3 +4,6 @@
 ./data/d435i
 .catkin_tools
 logs
+data/d435i/2024-12-08-20-40-01.bag
+data/d435i/d435i.bag
+.catkin_workspace
