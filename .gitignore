@@ -1,9 +1,12 @@
 /build
 /devel
 /data/ca013
-./data/d435i
 .catkin_tools
 logs
-data/d435i/2024-12-08-20-40-01.bag
-data/d435i/d435i.bag
 .catkin_workspace
+
+# Ignore all bag files (ROS bag data files)
+*.bag
+
+# Ignore specific data directories
+data/d435i/
